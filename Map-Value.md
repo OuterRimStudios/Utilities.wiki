@@ -33,7 +33,7 @@ Maps a value that exists between a range to be within a new range.
 
 ***
 
-# [MathUtilities](https://github.com/OuterRimStudios/Utilities/wiki/Math-Utilities).MapValue
+# [MathUtilities](https://github.com/OuterRimStudios/Utilities/wiki/Math-Utilities).MapValue01
 
 public static float **MapValue01**(**float** currentRangeMin, **float** currentRangeMax, **float** value)
 
