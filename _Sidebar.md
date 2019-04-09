@@ -6,6 +6,6 @@
     * Get Random Item
     * Get Random Items
 * [Math Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Math-Utilities)
-    * Map Value
+    * [Map Value](https://github.com/OuterRimStudios/Utilities/wiki/Map-Value)
     * Clamp
     * Check Distance
