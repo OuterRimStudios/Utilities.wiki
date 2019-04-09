@@ -5,9 +5,13 @@ public static float **MapValue**(float **newRangeMin**, float **newRangeMax**, f
 
 ## Parameters
 **newRangeMin**               The minimum value of the range within which the value will be mapped.
+
 **newRangeMax**               The maximum value of the range within which the value will be mapped.
+
 **currentRangeMin**           The minimum value of the range that the value currently exists.
+
 **currentRangeMax**           The maximum value of the range that the value currently exists.
+
 **value**                     The value to be mapped within the new range.
 
 ## Returns
