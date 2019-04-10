@@ -1,0 +1,1 @@
+_Full script can be found [here](https://github.com/OuterRimStudios/Utilities/blob/master/CollectionUtilities.cs)_
