@@ -2,10 +2,11 @@
 ***
 
 * Home
-* Collection Utilities
+* [Collection Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Collection-Utilities)
     * Get Random Item
     * Get Random Items
 * [Math Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Math-Utilities)
     * [Map Value](https://github.com/OuterRimStudios/Utilities/wiki/Map-Value)
     * [Clamp](https://github.com/OuterRimStudios/Utilities/wiki/Clamp)
     * [Check Distance](https://github.com/OuterRimStudios/Utilities/wiki/Check-Distance)
+
