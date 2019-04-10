@@ -8,4 +8,4 @@
 * [Math Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Math-Utilities)
     * [Map Value](https://github.com/OuterRimStudios/Utilities/wiki/Map-Value)
     * [Clamp](https://github.com/OuterRimStudios/Utilities/wiki/Clamp)
-    * Check Distance
+    * [Check Distance](https://github.com/OuterRimStudios/Utilities/wiki/Check-Distance)
