@@ -24,3 +24,30 @@ Get a random element of a given array.
             string randName = CollectionUtilites.GetRandomItem(names);    //Returns a random name from the array
         }
     }
+
+***
+
+public static T **GetRandomItem<T>**(this **List<T>** list)
+
+
+## Parameters
+**list** The list of objects to choose from.
+
+## Returns
+**T** a random element from the entered list.
+
+##Description
+Get a random element of a given list.
+
+    using UnityEngine;
+    using OuterRimStudios.Utilities;
+
+    public class ExampleClass : MonoBehaviour
+    {
+        List<string> names = new List<string>() {"Sam", "Hector", "Jeff"};
+
+        void Start()
+        {
+            string randName = CollectionUtilites.GetRandomItem(names);    //Returns a random name from the array
+        }
+    }
