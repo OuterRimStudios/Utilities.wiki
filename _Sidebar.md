@@ -10,6 +10,6 @@
     * [Clamp](https://github.com/OuterRimStudios/Utilities/wiki/Clamp)
     * [Check Distance](https://github.com/OuterRimStudios/Utilities/wiki/Check-Distance)
 * [Target Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Target-Utilities)
-    * Get Closest Object
-    * Get Closest Objects
-    * Get Point
+    * [Get Closest Object](https://github.com/OuterRimStudios/Utilities/wiki/Get-Closest-Object)
+    * [Get Closest Objects](https://github.com/OuterRimStudios/Utilities/wiki/Get-Closest-Objects)
+    * [Get Point](https://github.com/OuterRimStudios/Utilities/wiki/Get-Point)
