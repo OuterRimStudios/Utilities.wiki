@@ -1,7 +1,7 @@
 ### Wiki Contents
 ***
 
-* Home
+* [Home](https://github.com/OuterRimStudios/Utilities/wiki)
 * [Collection Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Collection-Utilities)
     * Get Random Item
     * Get Random Items
