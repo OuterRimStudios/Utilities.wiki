@@ -4,7 +4,7 @@
 * [Home](https://github.com/OuterRimStudios/Utilities/wiki)
 * [Collection Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Collection-Utilities)
     * [Get Random Item](https://github.com/OuterRimStudios/Utilities/wiki/Get-Random-Item)
-    * Get Random Items
+    * [Get Random Items](https://github.com/OuterRimStudios/Utilities/wiki/Get-Random-Items)
 * [Math Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Math-Utilities)
     * [Map Value](https://github.com/OuterRimStudios/Utilities/wiki/Map-Value)
     * [Clamp](https://github.com/OuterRimStudios/Utilities/wiki/Clamp)
