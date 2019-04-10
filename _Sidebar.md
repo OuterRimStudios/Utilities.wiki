@@ -9,4 +9,7 @@
     * [Map Value](https://github.com/OuterRimStudios/Utilities/wiki/Map-Value)
     * [Clamp](https://github.com/OuterRimStudios/Utilities/wiki/Clamp)
     * [Check Distance](https://github.com/OuterRimStudios/Utilities/wiki/Check-Distance)
-
+* [Target Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Target-Utilities)
+    * Get Closest Object
+    * Get Closest Objects
+    * Get Point
