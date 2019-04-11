@@ -1,6 +1,6 @@
 # [CollectionUtilities](https://github.com/OuterRimStudios/Utilities/wiki/Collection-Utilities).GetRandomItem
 
-public static T **GetRandomItem<T>**(this **T[]** array)
+public static T **GetRandomItem\<T\>**(this **T[]** array)
 
 
 ## Parameters
@@ -27,7 +27,7 @@ Get a random element of a given array.
 
 ***
 
-public static T **GetRandomItem<T>**(this **List<T>** list)
+public static T **GetRandomItem\<T\>**(this **List\<T\>** list)
 
 
 ## Parameters
@@ -44,7 +44,7 @@ Get a random element of a given list.
 
     public class ExampleClass : MonoBehaviour
     {
-        List<string> names = new List<string>() {"Sam", "Hector", "Jeff"};
+        List\<string\> names = new List\<string\>() {"Sam", "Hector", "Jeff"};
 
         void Start()
         {
