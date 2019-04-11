@@ -58,7 +58,7 @@ Calculates the closest object from a given array of Transforms.
 
 ***
 
-public static Transform **GetClosestObject**(**List<GameObject>** objects, **Vector3** originPos)
+public static Transform **GetClosestObject**(**List\<GameObject\>** objects, **Vector3** originPos)
 
 
 ## Parameters
@@ -87,7 +87,7 @@ Calculates the closest object from a given list of GameObjects.
 
 ***
 
-public static Transform **GetClosestObject**(**List<Transform>** objects, **Vector3** originPos)
+public static Transform **GetClosestObject**(**List\<Transform\>** objects, **Vector3** originPos)
 
 
 ## Parameters
