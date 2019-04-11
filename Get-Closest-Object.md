@@ -19,7 +19,7 @@ Calculates the closest object from a given array of GameObjects.
 
     public class ExampleClass : MonoBehaviour
     {
-        GameObject[] enemies = new GameObject[];    //Assuming this is filled in the inspector
+        public GameObject[] enemies = new GameObject[];    //Assuming this is filled in the inspector
 
         void Start()
         {
@@ -48,7 +48,7 @@ Calculates the closest object from a given array of Transforms.
 
     public class ExampleClass : MonoBehaviour
     {
-        Transform[] enemies = new Transform[];    //Assuming this is filled in the inspector
+        public Transform[] enemies = new Transform[];    //Assuming this is filled in the inspector
 
         void Start()
         {
@@ -77,7 +77,7 @@ Calculates the closest object from a given list of GameObjects.
 
     public class ExampleClass : MonoBehaviour
     {
-        List<GameObject> enemies = new List<GameObject>();    //Assuming this is filled in the inspector
+        public List<GameObject> enemies = new List<GameObject>();    //Assuming this is filled in the inspector
 
         void Start()
         {
@@ -106,7 +106,7 @@ Calculates the closest object from a given list of Transforms.
 
     public class ExampleClass : MonoBehaviour
     {
-        List<Transform> enemies = new List<Transform>();    //Assuming this is filled in the inspector
+        public List<Transform> enemies = new List<Transform>();    //Assuming this is filled in the inspector
 
         void Start()
         {
