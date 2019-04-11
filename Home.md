@@ -1,5 +1,5 @@
 # Welcome to the Utilities wiki!
-
-[Collection Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Collection-Utilities)
-[Math Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Math-Utilities)
-[Target Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Target-Utilities)
+***
+* [Collection Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Collection-Utilities)
+* [Math Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Math-Utilities)
+* [Target Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Target-Utilities)
