@@ -84,3 +84,32 @@ Calculates the closest object from a given list of GameObjects.
             Transform closestEnemy = TargetUtilities.GetClosestObject(enemies, transform.position);    //Returns the enemy that is closest to this object
         }
     }
+
+***
+
+public static Transform **GetClosestObject**(**List<Transform>** objects, **Vector3** originPos)
+
+
+## Parameters
+**objects** List of objects to compare distances.
+
+**originPos** Position to check distance from.
+
+## Returns
+**Transform** of closest object.
+
+## Description
+Calculates the closest object from a given list of Transforms.
+
+    using UnityEngine;
+    using OuterRimStudios.Utilities;
+
+    public class ExampleClass : MonoBehaviour
+    {
+        List<Transform> enemies = new List<Transform>();    //Assuming this is filled in the inspector
+
+        void Start()
+        {
+            Transform closestEnemy = TargetUtilities.GetClosestObject(enemies, transform.position);    //Returns the enemy that is closest to this object
+        }
+    }
