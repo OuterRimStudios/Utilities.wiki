@@ -36,7 +36,7 @@ public static T **GetRandomItem\<T\>**(this **List\<T\>** list)
 ## Returns
 **T** a random element from the entered list.
 
-##Description
+## Description
 Get a random element of a given list.
 
     using UnityEngine;
@@ -44,7 +44,7 @@ Get a random element of a given list.
 
     public class ExampleClass : MonoBehaviour
     {
-        List\<string\> names = new List\<string\>() {"Sam", "Hector", "Jeff"};
+        List<string> names = new List<string>() {"Sam", "Hector", "Jeff"};
 
         void Start()
         {
