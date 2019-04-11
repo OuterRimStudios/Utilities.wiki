@@ -1,6 +1,6 @@
 # [CollectionUtilities](https://github.com/OuterRimStudios/Utilities/wiki/Collection-Utilities).GetRandomItems
 
-public static List<T> **GetRandomItems<T>**(this **List<T>** list, **int** amount)
+public static List\<T\> **GetRandomItems<T>**(this **List\<T\>** list, **int** amount)
 
 
 ## Parameters
@@ -9,7 +9,7 @@ public static List<T> **GetRandomItems<T>**(this **List<T>** list, **int** amoun
 **amount** The number of items in the returned list.
 
 ## Returns
-**List<T>** Returns a randomized list of elements from the entered list.
+**List\<T\>** Returns a randomized list of elements from the entered list.
 
 ## Description
 Gets a list of random elements of a given list.
@@ -29,7 +29,7 @@ Gets a list of random elements of a given list.
 
 ***
 
-public static T[] **GetRandomItems<T>**(this **T[]** array, **int** amount)
+public static T[] **GetRandomItems\<T\>**(this **T[]** array, **int** amount)
 
 
 ## Parameters
