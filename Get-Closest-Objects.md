@@ -13,7 +13,7 @@ public static List<Transform> **GetClosestObjects**(**List<GameObject>** objects
 **amount** Number of objects to return.
 
 ## Returns
-**List<Transform>** of closest objects.
+**List\<Transform\>** of closest objects.
 
 ## Description
 Calculates the closest object from a given list of GameObjects.
@@ -44,7 +44,7 @@ public static List<Transform> **GetClosestObjects**(**List<Transform>** objects,
 **amount** Number of objects to return.
 
 ## Returns
-**List<Transform>** of closest objects.
+**List\<Transform\>** of closest objects.
 
 ## Description
 Calculates the closest object from a given list of Transforms.
