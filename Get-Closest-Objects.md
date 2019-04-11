@@ -2,7 +2,7 @@
 
 
 
-public static List<Transform> **GetClosestObjects**(**List<GameObject>** objects, **Vector3** originPos, **int** amount)
+public static List\<Transform\> **GetClosestObjects**(**List\<GameObject\>** objects, **Vector3** originPos, **int** amount)
 
 
 ## Parameters
@@ -33,7 +33,7 @@ Calculates the closest object from a given list of GameObjects.
 
 ***
 
-public static List<Transform> **GetClosestObjects**(**List<Transform>** objects, **Vector3** originPos, **int** amount)
+public static List\<Transform\> **GetClosestObjects**(**List\<Transform\>** objects, **Vector3** originPos, **int** amount)
 
 
 ## Parameters
