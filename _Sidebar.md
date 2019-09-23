@@ -3,7 +3,7 @@
 
 * [Home](https://github.com/OuterRimStudios/Utilities/wiki)
 * [Analytics Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Analytics-Utilities)
-    * [Event](https://github.com/OuterRimStudios/Utilities/wiki/Get-Random-Item)
+    * [Event](https://github.com/OuterRimStudios/Utilities/wiki/Event)
 * [Collection Utilities](https://github.com/OuterRimStudios/Utilities/wiki/Collection-Utilities)
     * [Get Random Item](https://github.com/OuterRimStudios/Utilities/wiki/Get-Random-Item)
     * [Get Random Items](https://github.com/OuterRimStudios/Utilities/wiki/Get-Random-Items)
